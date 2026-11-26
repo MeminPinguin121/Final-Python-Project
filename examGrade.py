@@ -1,0 +1,12 @@
+Grade = (score / max_score) * 100
+
+if Grade >= 90:
+        grade = "A"
+    elif Grade >= 80:
+        grade = "B"
+    elif Grade >= 70:
+        grade = "C"
+    elif Grade >= 60:
+        grade = "D"
+    else:
+        grade = "F"
