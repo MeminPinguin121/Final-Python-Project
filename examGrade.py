@@ -10,3 +10,6 @@ if Grade >= 90:
         grade = "D"
     else:
         grade = "F"
+
+passed = grade in ("A", "B", "C", "D")
+    return percentage, grade, passed
