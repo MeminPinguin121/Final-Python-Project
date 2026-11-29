@@ -1,23 +1,22 @@
-questions = [
+
+# First Im using a list to keep the questions in order from first to last.
+
+exam = [
     {
-        "question": "Which languages are compiled rather than interpreted?",
-        "choices": {"A": "Python", "B": "C#", "C": "C++"},
-        "answer": {"C", "A"},
+        #First question:
+        "question": "Which of these are programming languages?",
+
+        # The list of choices the user can make:
+        "choices": {
+            "A": "Python",
+            "B": "HTML",
+            "C": "C++",
+        },
+        "answers": ["A", "C"],  # <---These are the correct answers
     },
+
 ]
 
-#Grade = (score / max_score) * 100
-
-#if Grade >= 90:
- #       grade = "A"
- #   elif Grade >= 80:
-  #      grade = "B"
-  #  elif Grade >= 70:
-   #     grade = "C"
-   # elif Grade >= 60:
-   #     grade = "D"
-    #else:
-    #    grade = "F"
-
-#passed = grade in ("A", "B", "C", "D")
- #   return percentage, grade, passed
+# The user starts with 0 points
+# +5 points for each correct choice, -5 points for each wrong choice
+score = 0
