@@ -3,16 +3,15 @@
 
 exam = [
     {
-        #First question:
+        # First question:
         "question": "Which of these are programming languages?",
-
         # The list of choices the user can make:
         "choices": {
             "A": "Python",
             "B": "HTML",
             "C": "C++",
         },
-        "answers": "AC",  # <---These are the correct answers
+        "answers": "AC",  # <--- These are the correct answers
     },
     {
         "question": "Which of these are data types in Python?",
@@ -97,21 +96,20 @@ else:
 # ---question 3---
 # Grabs the third question dictionary (index 2) from `exam`.
 q3 = exam[2]
-
-print("Question 3:", q2["question"])
+print("\nQuestion 3:", q3["question"])
 print("  A:", q3["choices"]["A"])
 print("  B:", q3["choices"]["B"])
 print("  C:", q3["choices"]["C"])
 
-ans3 = input("Your answer(s):")
+ans3 = input("Your answer(s): ").strip().upper()
 
 if ans3 == q3["answers"]:
     print("All Correct! +10 points")
     score += 10
-elif ans3 == "A" or ans3 == "B":
-    print("One right answer (A or B)! +5 points")
+elif ans3 in ("A", "C"):
+    print("One right answer (A or C)! +5 points")
     score += 5
-elif ans3 == "C" or ans3 == "AC" or ans3 == "BC" or ans3 == "ABC":
+elif ans3 in ("B", "AB", "BC", "ABC"):
     print("Wrong choice(s) picked! -5 points")
     score -= 5
 else:
